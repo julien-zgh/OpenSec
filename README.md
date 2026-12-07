@@ -19,7 +19,7 @@ The repository brings together publicly available security reports, responsible 
 
 | Project | Finding | Status | CVE |
 |---|---|---|---|
-| AureusERP | [Mass Assignment Leading to Cross-Company Data Creation & Modification](findings/aureuserp/1765-cross-company-mass-assignment.md) | In review; bug fix proposed | CVE-2026-142093 |
+| AureusERP | [Mass Assignment Leading to Cross-Company Data Creation & Modification](findings/aureuserp/1765-cross-company-mass-assignment.md) | In review; bug fix proposed | [CVE-2026-142093](https://cve.org/CVERecord?id=CVE-2026-142093) |
 | IDURAR ERP/CRM | [Forgot-Password User Enumeration, Email Bombing & No Rate Limiting](findings/idurar-erp-crm/1536-forgot-password-enumeration-rate-limiting.md) | Backlog | ❌ |
 | IDURAR ERP/CRM | [Predictable and Non-Expiring Password-Reset Token](findings/idurar-erp-crm/1537-password-reset-token.md) | Backlog | ❌ |
 
