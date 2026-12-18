@@ -8,6 +8,7 @@
 * **CWE:** CWE-1236
 * **Suggested severity:** Low (CVSS 3.1 ~`AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:L/A:N`)
 * **Public Report:** [https://github.com/allegro/ralph/issues/3991](https://github.com/allegro/ralph/issues/3991)
+* **CVE:**: [CVE-2026-155666](https://www.cve.org/CVERecord?id=CVE-2026-155666)
 
 ## Summary
 

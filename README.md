@@ -21,8 +21,8 @@ The repository brings together publicly available security reports, responsible 
 |---|---|---|---|
 | Laraadmin | [Cross-Module Information Disclosure via LA Logs content](findings/laraadmin/330-cross-module-information-disclosure-via-la-logs-content.md) | ❌ |
 | Allegro-Ralph | [Cloud sync webhook accepts unauthenticated requests](findings/allegro-ralph/3989-cloud-sync-webhook-accepts-unauthenticated-requests.md) | ❌ |
-| Allegro-Ralph | [Stored XSS Transition Error Message](findings/allegro-ralph/3990-stored-xss-transition-error-message.md) | ❌ |
-| Allegro-Ralph | [CSV/Excel formula injection in report and admin exports](findings/allegro-ralph/3991-csv-excel-formula-injection-in-report-and-admin-exports.md) | ❌ |
+| Allegro-Ralph | [Stored XSS Transition Error Message](findings/allegro-ralph/3990-stored-xss-transition-error-message.md) | [CVE-2026-155667](https://www.cve.org/CVERecord?id=CVE-2026-155667) |
+| Allegro-Ralph | [CSV/Excel formula injection in report and admin exports](findings/allegro-ralph/3991-csv-excel-formula-injection-in-report-and-admin-exports.md) | [CVE-2026-155666](https://www.cve.org/CVERecord?id=CVE-2026-155666) |
 | AureusERP | [Mass Assignment Leading to Cross-Company Data Creation & Modification](findings/aureuserp/1765-cross-company-mass-assignment.md) | [CVE-2026-142093](https://cve.org/CVERecord?id=CVE-2026-142093) |
 | IDURAR ERP/CRM | [Forgot-Password User Enumeration, Email Bombing & No Rate Limiting](findings/idurar-erp-crm/1536-forgot-password-enumeration-rate-limiting.md) | ❌ |
 | IDURAR ERP/CRM | [Predictable and Non-Expiring Password-Reset Token](findings/idurar-erp-crm/1537-password-reset-token.md) | ❌ |

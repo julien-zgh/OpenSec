@@ -7,6 +7,7 @@
 * **CWE:** CWE-79, CWE-116
 * **Suggested severity:** Medium (higher if targeting superusers; CVSS 3.1 ~`AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N`, 5.4)
 * **Public Report:** [https://github.com/allegro/ralph/issues/3990](https://github.com/allegro/ralph/issues/3990)
+* **CVE:** [CVE-2026-155667](https://www.cve.org/CVERecord?id=CVE-2026-155667)
 
 ## Summary
 
