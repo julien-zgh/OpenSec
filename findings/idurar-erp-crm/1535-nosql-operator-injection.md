@@ -4,8 +4,6 @@
 - **Public report:** [Issue #1535](https://github.com/idurar/idurar-erp-crm/issues/1535)
 - **Report type:** Security issue
 - **CVE:** ❌
-- **Public status:** Done
-- **Reported by:** [julien-zgh](https://github.com/julien-zgh)
 
 ## Summary
 
