@@ -18,7 +18,7 @@ The repository brings together publicly available security reports, responsible 
 ### Security Reports
 
 | Project | Finding | CVE |
-|---|---|---|---|
+|---|---|---|
 | Laraadmin | [Cross-Module Information Disclosure via LA Logs content](findings/laraadmin/330-cross-module-information-disclosure-via-la-logs-content.md) | ❌ |
 | Allegro-Ralph | [Cloud sync webhook accepts unauthenticated requests](findings/allegro-ralph/3989-cloud-sync-webhook-accepts-unauthenticated-requests.md) | ❌ |
 | Allegro-Ralph | [Stored XSS Transition Error Message](findings/allegro-ralph/3990-stored-xss-transition-error-message.md) | [CVE-2026-155667](https://www.cve.org/CVERecord?id=CVE-2026-155667) |
