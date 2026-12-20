@@ -9,6 +9,7 @@
 * **Suggested severity:** Medium / Low (CVSS 3.1 ~4.3: `AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N`)
 * **Required privileges:** Authenticated user with `ADMIN_PANEL` permission and `LA_logs` view access
 * **Public Report:** [https://github.com/dwijitsolutions/laraadmin/issues/330](https://github.com/dwijitsolutions/laraadmin/issues/330)
+- **CVE:** [CVE-2026-155913](https://cve.org/CVERecord?id=CVE-2026-155913)
 
 ## Summary
 
